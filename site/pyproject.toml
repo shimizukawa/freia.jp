@@ -3,7 +3,7 @@ name = "freia.jp"
 version = "0"
 requires-python = ">=3.14"
 dependencies = [
-    "docutils>=0.17",
+    "docutils>=0.23.1",
     "funcparserlib>=1.0.0a0",
     "janome>=0.5.0",
     "pillow>=13.0.0",
