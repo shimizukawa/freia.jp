@@ -4,16 +4,36 @@ Talks
 
 
 
+`PyCon mini Tokyo の発表スライド`__
+========================================
+`イベント公式サイト`__
+
+.. __: https://docs.google.com/presentation/d/e/2PACX-1vTzv_Y4rPr-e4WNbIHZIJ-Ir7v_5DVuiMWmPD8FdQ-AQVjs4-6ibglWSZ3TqbZfCtSsgiEe2uEfq1WL/pub
+.. __: https://mini-tokyo.pycon.jp/ja/
+
+  .. raw:: html
+
+    <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vTzv_Y4rPr-e4WNbIHZIJ-Ir7v_5DVuiMWmPD8FdQ-AQVjs4-6ibglWSZ3TqbZfCtSsgiEe2uEfq1WL/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="480" height="299" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+
 `AI時代のクリティカル・ライティング 〜 AIが書いた文章を、自分の成果物にする`__
 =================================================================================
 2026.11.06. at `TechLead Conference 2026 Autumn`__
 
 .. __: https://docs.google.com/presentation/d/e/2PACX-1vTgR-OsVY2GD74fk5ecl8BVXjZKPPGLAbR0hUq9BsqPwDvWLYIk4ldeBeHWD8dc817H8oezYISTU8tr/pub
-.. __: https://2025.pycon.jp/ja/timetable/talk/ZFYREY
+.. __: https://sansan.connpass.com/event/400516/
 
   .. raw:: html
 
     <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vTgR-OsVY2GD74fk5ecl8BVXjZKPPGLAbR0hUq9BsqPwDvWLYIk4ldeBeHWD8dc817H8oezYISTU8tr/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="480" height="300" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+
+`Creating Presentation Slides with the Retro Game Engine Pyxel`__
+=====================================================================
+2026.03.22. at `PythonAsia 2026`__
+
+.. __: https://shimizukawa.github.io/pyxel-slide-pyasia-2026/index.html
+.. __: https://pretalx.com/python-asia-2026/talk/SHDM83/
+
+* 参加レポート: :doc:`/blog/2026/04/pythonasia2026/index`
 
 `pytestを爆速にする10の方法`__
 ==============================
@@ -52,6 +72,15 @@ Talks
     <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQkEe97w7bH2X_8-xx6EzZHMVHXx10AqxWfzIbA_qF88J4LFz70KXU39VWzejF0Oeh1m7fwbgDXUZhI/embed?start=false&loop=false&delayms=3000" frameborder="0" width="480" height="299" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
 * 動画: 後日公開？
+
+`未知との出会い`__
+================================
+2025.02.08. at `PyCon mini Shizuoka 2024 Continue`__
+
+.. __: https://freia.jp/taka/slides/pyconshizu2024/
+.. __: https://shizuoka.pycon.jp/2024-continue/
+
+* 参加レポート: :doc:`/blog/2025/02/pyconshizuoka2024/index`
 
 `海外カンファレンスの行き方 エクストリーム編`__
 ==================================================
